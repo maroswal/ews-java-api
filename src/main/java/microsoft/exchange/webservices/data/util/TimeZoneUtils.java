@@ -153,6 +153,8 @@ public final class TimeZoneUtils {
     map.put("America/Cayman", "SA Pacific Standard Time");
     map.put("America/Chicago", "Central Standard Time");
     map.put("America/Chihuahua", "Mountain Standard Time (Mexico)");
+    map.put("America/Ciudad_Juarez", "Mountain Standard Time");
+    map.put("America/Coyhaique", "Magallanes Standard Time");
     map.put("America/Coral_Harbour", "SA Pacific Standard Time");
     map.put("America/Cordoba", "Argentina Standard Time");
     map.put("America/Costa_Rica", "Central America Standard Time");
@@ -174,6 +176,8 @@ public final class TimeZoneUtils {
     map.put("America/Fortaleza", "SA Eastern Standard Time");
     map.put("America/Glace_Bay", "Atlantic Standard Time");
     map.put("America/Godthab", "Greenland Standard Time");
+    map.put("America/Nuuk", "Greenland Standard Time");
+    map.put("America/Punta_Arenas", "Magallanes Standard Time");
     map.put("America/Goose_Bay", "Atlantic Standard Time");
     map.put("America/Grand_Turk", "SA Western Standard Time");
     map.put("America/Grenada", "SA Western Standard Time");
@@ -485,6 +489,11 @@ public final class TimeZoneUtils {
     map.put("Europe/Jersey", "GMT Standard Time");
     map.put("Europe/Kaliningrad", "Kaliningrad Standard Time");
     map.put("Europe/Kiev", "FLE Standard Time");
+    map.put("Europe/Kyiv", "FLE Standard Time");
+    map.put("Europe/Kirov", "Russian Standard Time");
+    map.put("Europe/Astrakhan", "Astrakhan Standard Time");
+    map.put("Europe/Ulyanovsk", "Astrakhan Standard Time");
+    map.put("Europe/Saratov", "Saratov Standard Time");
     map.put("Europe/Lisbon", "GMT Standard Time");
     map.put("Europe/Ljubljana", "Central Europe Standard Time");
     map.put("Europe/London", "GMT Standard Time");
